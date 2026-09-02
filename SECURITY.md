@@ -37,10 +37,11 @@ Two points catch most reporters:
 - **Pekko remoting assumes a trusted network.** An `ActorSystem` is not
   designed to be exposed to an untrusted network; it is expected to be
   protected by network security such as a firewall, and optionally TLS with
-  mutual authentication. See §4 and §7.
+  mutual authentication. See Background / System Overview and Actors and
+  Assets.
 - **All nodes in a Pekko cluster are trusted equally.** There is no
   Byzantine-peer model — a finding whose precondition is "a cluster member
-  misbehaves" is out of model. See §7.
+  misbehaves" is out of model. See Goals and Non-Goals.
 
 ## Further Security Documentation
 
